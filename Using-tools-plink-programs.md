@@ -1,4 +1,3 @@
-# Using tools-plink programs
 
 This page contains command-line use for the programs listed in tools-page and useful details.
 ***
