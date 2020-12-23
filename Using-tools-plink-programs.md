@@ -1,5 +1,9 @@
-
 This page contains command-line use for the programs listed in tools-page and useful details.
+
+1. [cutHits](https://github.com/pierrefaux/tools-plink/wiki/Using-tools-plink-programs/_edit#cuthits)
+2. [partialR2-plink](https://github.com/pierrefaux/tools-plink/wiki/Using-tools-plink-programs/#partialr2plink)
+3. [archaicMapping](https://github.com/pierrefaux/tools-plink/wiki/Using-tools-plink-programs/#archaicmapping)
+
 ***
 ## cutHits
 ### Use
