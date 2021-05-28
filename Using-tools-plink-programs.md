@@ -82,7 +82,7 @@ To test association between a given trait and the modern/archaic origin of an al
 Takes as input a list of introgression tracts defined per haplotype, recodes each SNP in Plink files with the number of archaic alleles they carry (0, 1 or 2) and test a phenotype for association with the so-recoded genotypes.
 
 ### Usage details
-Run the following command (`#GWASes`= the number of GWASes):
+Run the following command :
     `archaicMapping [hmm-input-file] [hmm-output-file] [chr-number]`
 
 ### Outputs
